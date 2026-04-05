@@ -1,0 +1,14 @@
+{
+  "feed_url": "http://127.0.0.1:9117/api/v2.0/indexers/thepiratebay/results/torznab/api?apikey=a870a244jn89qjwgvn1us4p46x3uff8b&t=search&cat=&q=",
+  "search_text": "",
+  "h265": true,
+  "p1080": true,
+  "max_size_mb": "",
+  "export_folder": "C:/Users/morf3/Downloads/tsave",
+  "saved_feeds": [
+    "https://tpb.party/rss//top100/200",
+    "https://www.limetorrents.fun/rss/16/",
+    "http://127.0.0.1:9117/api/v2.0/indexers/yts/results/torznab/api?apikey=a870a244jn89qjwgvn1us4p46x3uff8b&t=search&cat=&q="
+  ],
+  "dark_mode": false
+}
